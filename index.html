@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="is">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stóra Hópverkefnið & Hönnunarsprettur</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="slideshow.css">
+</head>
+<body>
+    <canvas id="bg-canvas"></canvas>
+
+    <div class="slideshow-container">
+        <!-- Slide 1: Title -->
+        <div class="slide active" id="slide-1">
+            <div class="content">
+                <div class="glitch-wrapper">
+                    <h1 class="glitch" data-text="Stóra Hópverkefnið">Stóra Hópverkefnið</h1>
+                </div>
+                <h2>& Hönnunarsprettur (Design Sprint)</h2>
+                <p>Vefforritun II - Vika 4-9</p>
+                <div class="controls-hint">
+                    <span class="key">←</span> <span class="key">→</span> til að fletta
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2: Yfirlit -->
+        <div class="slide" id="slide-2">
+            <div class="content">
+                <h2>Verkefnið í hnotskurn</h2>
+                <p>Samfellt verkefni sem spannar næstu 6 vikur.</p>
+                <div class="cards">
+                    <div class="card">
+                        <h3>V3: Hönnunarsprettur</h3>
+                        <p>Vika 4 - Hugmyndavinna og prótótýpur.</p>
+                    </div>
+                    <div class="card">
+                        <h3>V4 & V5: Smíðin</h3>
+                        <p>Vika 5-6 - MVP, Bakendi & Framendi.</p>
+                    </div>
+                    <div class="card">
+                        <h3>V6: Lokaafurð</h3>
+                        <p>Vika 8-9 - Fínpússun og kynning.</p>
+                    </div>
+                </div>
+                <p style="margin-top: 2rem; font-size: 1.2rem;">Áhersla á <strong>Github Teymisvinnu</strong> (Branches, Pull Requests).</p>
+            </div>
+        </div>
+
+        <!-- Slide 3: Hönnunarsprettur Intro -->
+        <div class="slide" id="slide-3">
+            <div class="content">
+                <h2>Hvað er Hönnunarsprettur?</h2>
+                <p>Aðferðafræði til að fara hratt frá hugmynd í prótótýpu.</p>
+                <ul class="feature-list">
+                    <li><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg></span> Sparar tíma og peninga.</li>
+                    <li><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path></svg></span> Sameinar teymið um eina sýn.</li>
+                    <li><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></span> Sýnir strax hvort hugmyndin virkar.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 4: Dagskráin -->
+        <div class="slide" id="slide-4">
+            <div class="content">
+                <h2>Dagskráin ykkar</h2>
+                <div class="timeline" style="max-height: 70vh;">
+                    <div class="timeline-item">
+                        <span class="percent">50 mín</span>
+                        <span class="desc">Fundur 1: Skilningur & Markmið</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="percent">100 mín</span>
+                        <span class="desc">Fundur 2: Hugmyndavinna & Skissur</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="percent">100 mín</span>
+                        <span class="desc">Fundur 3: Ákvörðun & Prótótýpa</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="percent">100 mín</span>
+                        <span class="desc">Fundur 4: Prófun & Næstu skref</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Fundur 1 -->
+        <div class="slide" id="slide-5">
+            <div class="content">
+                <h2>Fundur 1 (50 mín)</h2>
+                <h3>Skilningur & Markmið</h3>
+                <div class="cards">
+                    <div class="card">
+                        <h3>Skilgreina vandamálið</h3>
+                        <p>Hvað erum við að leysa? Fyrir hvern?</p>
+                    </div>
+                    <div class="card">
+                        <h3>Kortleggja ferlið</h3>
+                        <p>Hvernig fer notandinn í gegnum lausnina?</p>
+                    </div>
+                    <div class="card">
+                        <h3>Velja markmið</h3>
+                        <p>Hvaða hluta ætlum við að leysa Fyrst?</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: Fundur 2 -->
+        <div class="slide" id="slide-6">
+            <div class="content">
+                <h2>Fundur 2 (100 mín)</h2>
+                <h3>Hugmyndavinna & Skissur</h3>
+                <ul class="feature-list">
+                    <li><span class="icon">✏️</span> <strong>Einstaklingsvinna (20 mín):</strong> Allir skissa sínar hugmyndir.</li>
+                    <li><span class="icon">🖼️</span> <strong>Kynning (30 mín):</strong> Hengja upp skissur og kynna stuttlega.</li>
+                    <li><span class="icon">⚡</span> <strong>Crazy 8s (10 mín):</strong> 8 hugmyndir á 8 mínútum.</li>
+                    <li><span class="icon">🎬</span> <strong>Storyboard (40 mín):</strong> Teikna upp söguna skref fyrir skref.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 7: Fundur 3 -->
+        <div class="slide" id="slide-7">
+            <div class="content">
+                <h2>Fundur 3 (100 mín)</h2>
+                <h3>Ákvörðun & Prótótýpa</h3>
+                <div class="cards">
+                    <div class="card">
+                        <h3>Ákvörðun</h3>
+                        <p>Veljið bestu lausnina. Ekki reyna að gera allt.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Smíða Prótótýpu</h3>
+                        <p>Notið Figma, blað og penna, eða einfaldan HTML/CSS kóða.</p>
+                    </div>
+                </div>
+                <p style="margin-top: 2rem;"><em>Markmiðið er að hafa eitthvað sem lítur út eins og raunveruleg lausn.</em></p>
+            </div>
+        </div>
+
+        <!-- Slide 8: Fundur 4 -->
+        <div class="slide" id="slide-8">
+            <div class="content">
+                <h2>Fundur 4 (100 mín)</h2>
+                <h3>Prófun & Næstu skref</h3>
+                <ul class="feature-list">
+                    <li><span class="icon">🧪</span> <strong>Notendaprófanir:</strong> Fáið annan hóp til að prófa.</li>
+                    <li><span class="icon">📝</span> <strong>Safna endurgjöf:</strong> Hvað virkaði? Hvað skildist ekki?</li>
+                    <li><span class="icon">✅</span> <strong>MVP Plan:</strong> Búa til Backlog fyrir forritunarvinnuna (V4).</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 9: Gangi ykkur vel! -->
+        <div class="slide" id="slide-9">
+            <div class="content">
+                <h1>Gangi ykkur vel!</h1>
+                <p>Munum: "Fail fast, learn faster."</p>
+                <button id="restart-btn" class="btn">Byrja aftur</button>
+            </div>
+        </div>
+
+        <div class="progress-bar-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        
+        <div class="slide-nav">
+            <button id="prev-btn" aria-label="Fyrri glæra">❮</button>
+            <div class="slide-counter"><span id="current-slide">1</span> / <span id="total-slides">9</span></div>
+            <button id="next-btn" aria-label="Næsta glæra">❯</button>
+        </div>
+    </div>
+
+    <!-- 
+        HINT: Ertu gamall tölvuleikjaspilari? 
+        Prófaðu klassíska kóðann: ↑ ↑ ↓ ↓ ← → ← → b a 
+    -->
+
+    <script src="slideshow.js"></script>
+</body>
+</html>
