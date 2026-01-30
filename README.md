@@ -2,7 +2,7 @@
 
 Kynningarefni fyrir stóra hópverkefnið í Vefforritun II (Vika 4-9), með sérstaka áherslu á Hönnunarsprett (Design Sprint).
 
-## Verkefnið í hnotskurn
+## Þetta verkefni í hnotskurn
 
 Samfellt verkefni sem spannar 6 vikur:
 
